@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Todo List</title>
+
+  <!-- اتصال فایل CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- کانتینر اصلی برای وسط‌چین کردن کل محتوا -->
+  <div class="container">
+
+    <!-- بخش Todo -->
+    <div class="todo">
+
+      <!-- عنوان -->
+      <h2>My Tasks</h2>
+
+      <!-- بخش input و دکمه -->
+      <div class="input-box">
+        <input 
+          type="text" 
+          id="taskInput" 
+          placeholder="Type your task here..."
+        >
+        <button id="addBtn">Add</button>
+      </div>
+
+      <!-- لیست تسک‌ها -->
+      <ul id="taskList">
+        <!-- آیتم‌ها با جاوااسکریپت اضافه می‌شوند -->
+      </ul>
+
+    </div>
+  </div>
+
+  <!-- اتصال فایل JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
